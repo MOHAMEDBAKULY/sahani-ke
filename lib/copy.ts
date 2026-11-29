@@ -55,13 +55,26 @@ export const copy = {
   related: { en: "Continue exploring", ar: "تابع الاستكشاف" },
   storiesCount: { en: "stories", ar: "قصص" },
   emptyBookmarks: {
-    en: "No saved stories yet. Bookmark from any field note.",
-    ar: "لا توجد قصص محفوظة بعد. احفظ من أي ملاحظة ميدانية.",
+    en: "No saved stories yet.",
+    ar: "لا توجد قصص محفوظة بعد.",
   },
+  emptyBookmarksHint: {
+    en: "Bookmark any field note to keep it here.",
+    ar: "احفظ أي ملاحظة ميدانية لتظهر هنا.",
+  },
+  emptyBookmarksCta: { en: "Browse stories", ar: "تصفح القصص" },
+  removeBookmark: { en: "Remove", ar: "إزالة" },
+  searchLabel: { en: "Search the atlas", ar: "ابحث في الأطلس" },
   searchPlaceholder: {
     en: "Search stories, destinations, trips",
     ar: "ابحث في القصص والوجهات والرحلات",
   },
+  searchLoading: { en: "Searching", ar: "جارٍ البحث" },
+  searchError: {
+    en: "Search could not finish. Try again.",
+    ar: "تعذر إكمال البحث. حاول مرة أخرى.",
+  },
+  searchRetry: { en: "Retry", ar: "إعادة المحاولة" },
   noResults: { en: "No matches on this coordinate.", ar: "لا توجد نتائج على هذا الإحداثي." },
   listen: { en: "Field audio", ar: "تسجيل ميداني" },
   gallery: { en: "Photographs", ar: "صور" },
