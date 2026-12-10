@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import type { Currency, Locale } from "@/lib/types";
 import { pathFor, switchLocalePath } from "@/lib/i18n";
 import { t } from "@/lib/copy";
@@ -13,10 +13,12 @@ export function SiteHeader({ locale, dark = false }: { locale: Locale; dark?: bo
   const pathname = usePathname();
   const { currency, setCurrency } = useCurrency();
   const [open, setOpen] = useState(false);
+  const [menuPath, setMenuPath] = useState(pathname);
 
-  useEffect(() => {
-    setOpen(false);
-  }, [pathname]);
+  if (menuPath !== pathname) {
+    setMenuPath(pathname);
+    if (open) setOpen(false);
+  }
 
   const tone = dark ? "text-highlighter-mint" : "text-forest-charcoal";
   const links = [
