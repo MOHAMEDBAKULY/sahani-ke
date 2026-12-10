@@ -78,6 +78,9 @@ export const copy = {
   noResults: { en: "No matches on this coordinate.", ar: "لا توجد نتائج على هذا الإحداثي." },
   listen: { en: "Field audio", ar: "تسجيل ميداني" },
   gallery: { en: "Photographs", ar: "صور" },
+  galleryPrev: { en: "Previous photograph", ar: "الصورة السابقة" },
+  galleryNext: { en: "Next photograph", ar: "الصورة التالية" },
+  galleryCounter: { en: "{current} / {total}", ar: "{current} / {total}" },
   route: { en: "Route", ar: "المسار" },
   timeline: { en: "Timeline", ar: "الجدول الزمني" },
   fallbackMap: {
@@ -107,6 +110,17 @@ export const copy = {
   exportCsv: { en: "Export CSV", ar: "تصدير CSV" },
   close: { en: "Close", ar: "إغلاق" },
   openNewsletter: { en: "Join the dispatch", ar: "انضم للنشرة" },
+  notFoundTitle: { en: "Off the map", ar: "خارج الخريطة" },
+  notFoundBody: {
+    en: "This coordinate is not in the atlas.",
+    ar: "هذا الإحداثي غير موجود في الأطلس.",
+  },
+  errorTitle: { en: "Route interrupted", ar: "توقف المسار" },
+  errorBody: {
+    en: "This page could not load. Retry when you are ready.",
+    ar: "تعذر تحميل هذه الصفحة. أعد المحاولة عندما تكون جاهزاً.",
+  },
+  loadingLabel: { en: "Loading", ar: "جارٍ التحميل" },
 } satisfies Copy;
 
 export function t(key: keyof typeof copy, locale: Locale): string {
