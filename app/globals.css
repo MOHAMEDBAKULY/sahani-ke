@@ -161,11 +161,43 @@ a {
   letter-spacing: -0.01em;
   text-transform: uppercase;
   cursor: pointer;
+  transition:
+    background-color 150ms cubic-bezier(0.23, 1, 0.32, 1),
+    transform 150ms cubic-bezier(0.23, 1, 0.32, 1);
+  will-change: transform;
 }
 
 .outlined-btn:hover,
 .outlined-btn:focus-visible {
   background: color-mix(in srgb, currentColor 12%, transparent);
+}
+
+.outlined-btn:active:not(:disabled):not([aria-disabled="true"]) {
+  transform: scale(0.97);
+}
+
+.outlined-btn:disabled,
+.outlined-btn[aria-disabled="true"] {
+  cursor: not-allowed;
+  opacity: 0.55;
+  transform: none;
+}
+
+.outlined-btn:focus-visible,
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .outlined-btn {
+    transition: none;
+  }
+
+  .outlined-btn:active:not(:disabled):not([aria-disabled="true"]) {
+    transform: none;
+  }
 }
 
 .inline-link {
@@ -194,6 +226,20 @@ select {
   padding: 12px 16px;
   outline: none;
   border-radius: 0;
+}
+
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+input:disabled,
+textarea:disabled,
+select:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
 }
 
 [dir="rtl"] .inline-link {
