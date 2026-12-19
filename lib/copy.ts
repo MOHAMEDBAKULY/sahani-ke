@@ -10,6 +10,8 @@ export const copy = {
   navGuides: { en: "Guides", ar: "الأدلة" },
   navBookmarks: { en: "Bookmarks", ar: "المحفوظات" },
   navSearch: { en: "Search", ar: "بحث" },
+  navMenu: { en: "Menu", ar: "القائمة" },
+  navCloseMenu: { en: "Close menu", ar: "إغلاق القائمة" },
   heroKicker: {
     en: "A digital atlas of East Africa and beyond",
     ar: "أطلس رقمي لشرق أفريقيا وما بعدها",

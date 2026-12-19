@@ -6,19 +6,27 @@ type Props = {
   onClick?: () => void;
   type?: "button" | "submit";
   className?: string;
+  disabled?: boolean;
 };
 
-export function OutlinedButton({ href, children, onClick, type = "button", className = "" }: Props) {
+export function OutlinedButton({
+  href,
+  children,
+  onClick,
+  type = "button",
+  className = "",
+  disabled = false,
+}: Props) {
   const cls = `outlined-btn ${className}`;
   if (href) {
     return (
-      <Link href={href} className={cls}>
+      <Link href={href} className={cls} aria-disabled={disabled || undefined} tabIndex={disabled ? -1 : undefined}>
         {children}
       </Link>
     );
   }
   return (
-    <button type={type} onClick={onClick} className={cls}>
+    <button type={type} onClick={onClick} className={cls} disabled={disabled}>
       {children}
     </button>
   );
