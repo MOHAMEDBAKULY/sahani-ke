@@ -45,6 +45,7 @@ export const copy = {
   bookmarked: { en: "Saved", ar: "محفوظ" },
   share: { en: "Share", ar: "شارك" },
   copied: { en: "Link copied", ar: "تم نسخ الرابط" },
+  copyFailed: { en: "Could not copy link", ar: "تعذر نسخ الرابط" },
   practical: { en: "Practical notes", ar: "ملاحظات عملية" },
   bestTime: { en: "Best time", ar: "أفضل وقت" },
   duration: { en: "Duration", ar: "المدة" },
