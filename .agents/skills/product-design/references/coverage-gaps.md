@@ -2,6 +2,10 @@
 
 Areas without an accepted standard. Do not invent a rule to fill these. Ask the owner when a change depends on one.
 
+Accepted owner decisions (2026-12-31) are **not** gaps: Desk stays English-only; keep the 12-second home newsletter auto-open; Mapbox is the production map; keep demo Desk login and the visible demo password hint. See `decision-log.md`.
+
+Still open: font naming (`--font-f37stout` vs Bebas Neue), and which remaining coverage gap becomes a standard first.
+
 ## Design source of truth
 
 - No Figma file, token package, or component Storybook is in this repository.
@@ -10,7 +14,6 @@ Areas without an accepted standard. Do not invent a rule to fill these. Ask the 
 
 ## Localization
 
-- Desk UI, login errors, and dashboard layout labels are English-only.
 - Story category names render in English on public pages.
 - Newsletter API error/success `message` values are English; the Arabic form can display them.
 - Header shows `AR`; `copy.language.ar` is `ع` and unused.
@@ -19,11 +22,8 @@ Areas without an accepted standard. Do not invent a rule to fill these. Ask the 
 
 ## Maps
 
-- Production map choice (SVG vs Mapbox) is not documented as a product decision.
-- Mapbox markers do not open the SVG selection card.
-- Mapbox failure does not currently remount the SVG atlas.
-- SVG empty state copy says destinations are listed below, but the empty branch returns only the caption.
-- Atlas SVG accessible name is English-only (`Africa atlas`).
+- Mapbox is the accepted production map. Remaining implementation gaps: markers do not open a destination card; load failure is swallowed; production still needs `NEXT_PUBLIC_MAPBOX_TOKEN`.
+- SVG atlas remains in code as a no-token fallback. It is not the production direction. SVG empty-state copy and the English-only `Africa atlas` label are leftover SVG issues, not a reason to keep investing in SVG.
 
 ## Motion and media
 
@@ -39,18 +39,15 @@ Areas without an accepted standard. Do not invent a rule to fill these. Ask the 
 - Newsletter pending disables the field and submit; label becomes `…`.
 - Settings and story editor save have no pending disable in the current forms.
 - Settings inputs use placeholders without visible labels.
-- Login demo path and visible demo password hint are present; production auth policy is not documented beyond a caption.
 
 ## Newsletter
 
-- 12-second auto-open on home is shipped behavior; whether it should remain is not an owner-written standard.
 - Subscribe API marks subscribers `pending` only when `RESEND_API_KEY` is set; otherwise `confirmed`. Confirmation UX is not specified.
 - Duplicate email still returns success.
 
 ## Desk
 
 - No dashboard-specific loading, error, or not-found UI.
-- No accepted bilingual Desk standard.
 - Translation desk covers story title/excerpt only.
 - Destructive actions (archive, delete) are not a documented pattern; archive exists as a story status.
 

@@ -27,8 +27,8 @@ Home regions, in order: dark hero with header, tagline/bio, atlas (`#atlas`), fe
 | ------- | ---- | ----- |
 | Header | `components/site/SiteHeader.tsx` | Wordmark Sahani.KE, nav, EN/AR, USD/KES, Menu below `lg`, Show atlas |
 | Footer | `components/site/SiteFooter.tsx` | About Maryam, social, search, Desk link |
-| Newsletter modal | `components/site/NewsletterForm.tsx` | Auto-opens on home after 12s unless dismissed or subscribed this session |
-| Atlas | `components/atlas/AtlasSection.tsx` | Country, content type, and category filters |
+| Newsletter modal | `components/site/NewsletterForm.tsx` | Owner decision: keep the 12s home auto-open unless dismissed or subscribed this session |
+| Atlas | `components/atlas/AtlasSection.tsx` | Country, content type, and category filters. Production map is Mapbox; SVG is not the production direction. |
 
 Header/newsletter accessibility decisions: `exemplars/pr-3-header-newsletter-a11y.md`.
 
@@ -36,7 +36,7 @@ Header/newsletter accessibility decisions: `exemplars/pr-3-header-newsletter-a11
 
 | Surface | Route | Notes |
 | ------- | ----- | ----- |
-| Login | `/dashboard/login` | Password + demo continue; `?next=` same-origin only |
+| Login | `/dashboard/login` | English-only. Keep password, demo continue, and visible demo password hint; `?next=` same-origin only |
 | Overview | `/dashboard` | Counts and story statuses |
 | Stories / editor | `/dashboard/stories`, `/dashboard/stories/[id]` | EN/AR title and excerpt, status, schedule |
 | Trips, destinations, guides, media, newsletter | matching `/dashboard/...` | Editorial lists |
@@ -44,7 +44,7 @@ Header/newsletter accessibility decisions: `exemplars/pr-3-header-newsletter-a11
 | Settings | `/dashboard/settings` | Bio, social, SEO titles |
 | Preview | `/dashboard/preview/stories/[slug]` | Draft preview |
 
-Desk chrome is English-only in current code. Login hardening: `exemplars/pr-4-share-login-hardening.md`.
+Desk chrome stays English-only by owner decision (2026-12-31). Do not bilingualize it. Login hardening: `exemplars/pr-4-share-login-hardening.md`.
 
 Unauthenticated dashboard requests redirect to `/dashboard/login?next=...` (`middleware.ts`).
 

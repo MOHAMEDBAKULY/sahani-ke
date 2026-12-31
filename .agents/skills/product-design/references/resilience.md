@@ -21,7 +21,7 @@ When changing public UI, verify `/en/...` and `/ar/...`. Arabic body copy is oft
 | Bookmarks | hydration skeleton, empty + Browse stories, populated, remove |
 | Newsletter | idle, pending, success, validation/network error |
 | Share | idle, native share, copied, copy failed; canceling native share does nothing |
-| Atlas | SVG map, empty "Map unavailable — destinations listed below.", Mapbox when `NEXT_PUBLIC_MAPBOX_TOKEN` is set |
+| Atlas | Mapbox when `NEXT_PUBLIC_MAPBOX_TOKEN` is set (production direction). SVG map remains a no-token fallback in current code, not the production map. |
 | Gallery | closed, open, previous/next, close |
 
 Do not invent billing, account, or offline-app states. They are not in this product.
@@ -35,9 +35,10 @@ Do not invent billing, account, or offline-app states. They are not in this prod
 
 ## Maps
 
-- Without a Mapbox token, `AtlasSection` renders the SVG `AtlasMap`.
-- With a token, `MapboxAtlas` mounts. Marker click currently does not open the destination card the SVG map uses. Treat that as a coverage gap, not a pattern.
-- Mapbox load failure is swallowed; the SVG atlas is described as failover in a comment, but `AtlasSection` does not currently swap back after a Mapbox mount failure.
+- Owner decision (2026-12-31): Mapbox is the production map. SVG is not the production direction.
+- Without a Mapbox token, current code still renders the SVG `AtlasMap`. Treat that as a fallback in shipped code, not as the map to extend for production.
+- With a token, `MapboxAtlas` mounts. Marker click currently does not open a destination card. Treat that as a coverage gap against the Mapbox direction.
+- Mapbox load failure is swallowed; `AtlasSection` does not currently swap to another map after a Mapbox mount failure.
 
 ## Content extremes
 

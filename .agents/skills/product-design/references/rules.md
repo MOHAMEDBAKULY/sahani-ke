@@ -64,6 +64,30 @@ Each accepted rule needs owner approval before it is treated as a new standard. 
 - Rule: verify rendered UI at 1440, 1024, 768, and 390 px. Public surfaces also need `en` and `ar`.
 - Source: owner skill adaptation for this repo
 
+## rule/desk-english-only
+
+- Scope: Desk chrome, login, dashboard labels and errors
+- Rule: keep the Desk English-only. Do not bilingualize Desk UI. Public atlas strings still need `en` and `ar`.
+- Source: owner decision 2026-12-31, `decision-log.md`
+
+## rule/newsletter-home-auto-open
+
+- Scope: home newsletter modal
+- Rule: keep the 12-second auto-open on home. Honor session dismiss and done flags. Do not auto-open on other routes.
+- Source: owner decision 2026-12-31, `decision-log.md`
+
+## rule/mapbox-production-map
+
+- Scope: public atlas maps
+- Rule: Mapbox is the production map. Do not treat the SVG atlas as the production direction.
+- Source: owner decision 2026-12-31, `decision-log.md`
+
+## rule/desk-demo-login
+
+- Scope: `/dashboard/login`
+- Rule: keep demo Desk login and the visible demo password hint. Keep same-origin `next` checks.
+- Source: owner decision 2026-12-31, `decision-log.md`
+
 ## rule/no-invented-standards
 
 - Scope: this skill

@@ -129,6 +129,7 @@ These are operating standards for this skill. Surface-specific rules live in `re
 - Do not add decorative novelty, motion, or copy unless it clarifies structure, state, or brand intent.
 - Keep the public atlas brutalist: zero radius except `.circle`, no shadows, uppercase mono chrome, mint/carbon/topo palette.
 - Public strings belong in `lib/copy.ts` with both `en` and `ar`.
+- Desk chrome stays English-only. Mapbox is the production map. Keep the 12-second home newsletter auto-open, demo Desk login, and the visible demo password hint.
 
 ## Review output
 

@@ -41,7 +41,7 @@ Do not nest dialogs. There is no shipped nested-modal pattern.
 
 On home only, if the session has not dismissed or completed subscribe, the modal opens after 12 seconds. Manual close writes `sahani.newsletter.dismissed`. Success writes `sahani.newsletter.done`. A persistent "Join the dispatch" trigger remains available.
 
-Whether a 12-second auto-open is the long-term standard is an owner question; it is current behavior.
+Owner decision (2026-12-31): keep the 12-second auto-open on home. Do not remove the timer, and do not auto-open on other routes.
 
 ## Search
 
@@ -75,6 +75,10 @@ After success, `?next=` is used only when it is a same-origin path starting with
 
 Source: PR #4. Middleware sets `next` to the attempted dashboard path.
 
+## Desk login
+
+Keep password login, the demo action `Continue as Maryam Rashid`, and the visible demo password hint. Owner decision (2026-12-31). Do not remove them in a polish or harden pass. Keep pending disable, `role="alert"` errors, and same-origin `next` checks.
+
 ## Currency
 
 Header `USD` / `KES` buttons with `aria-pressed`. Practical panel stay/food amounts follow the selection.
@@ -85,7 +89,7 @@ Atlas filters are native `<select>` elements with visible caption labels: Countr
 
 ## Map pin
 
-SVG pins are keyboard-activatable (`Enter` / Space) and named with the localized destination. Selection opens a card with destination CTA and Close.
+Production map direction is Mapbox (owner decision, 2026-12-31). SVG pins and the SVG selection card are not the production map pattern. Do not extend the SVG atlas as the live map. Mapbox marker interaction is still incomplete; see `coverage-gaps.md`.
 
 ## Locale and currency switching
 

@@ -27,8 +27,8 @@ Share sits on the story reading path. Copying after the reader cancelled the sha
 
 ## Known flaws (do not copy)
 
-- Login UI, including pending `Entering…` and error strings, is English-only.
-- Demo continue and the visible demo password hint remain product/security questions for the owner.
+- Login UI, including pending `Entering…` and error strings, stays English-only by owner decision (2026-12-31).
+- Demo continue and the visible demo password hint are accepted Desk login behavior (owner decision 2026-12-31). Do not remove them in a harden pass.
 - Share press motion is present; this PR did not re-verify 1440 / 1024 / 768 / 390 in the written record.
 
 ## Evidence

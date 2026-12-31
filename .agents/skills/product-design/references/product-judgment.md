@@ -55,11 +55,19 @@ For material changes, write:
 - A backend change that alters search results, subscribe success, login redirect, published visibility, or bookmark persistence is user-facing.
 - If the job, default, or consequence is unsettled, stop in Shape and ask the owner. Do not hide the choice inside implementation.
 
+## Accepted product decisions
+
+Owner decisions dated 2026-12-31. Follow `decision-log.md`.
+
+- The Desk stays English-only.
+- Keep the 12-second newsletter auto-open on home.
+- Mapbox is the production map. The SVG atlas is not the production direction.
+- Keep the demo Desk login and the visible demo password hint.
+
 ## Open product questions
 
 These are not settled standards. See `coverage-gaps.md`.
 
-- Whether the Desk should become bilingual.
-- Whether Mapbox or the SVG atlas is the intended production map.
+- Font naming (`--font-f37stout` vs loaded Bebas Neue).
+- Which remaining coverage gap becomes a standard first.
 - Whether newsletter confirmation email is required before a subscriber is treated as confirmed.
-- Whether demo Desk login (`Continue as Maryam Rashid`) remains acceptable.

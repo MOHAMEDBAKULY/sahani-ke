@@ -26,7 +26,7 @@ Do not switch the product to generic SaaS language ("Get started", "Oops", "Some
 - Scope: public UI strings.
 - Rule: new public chrome, empty, error, and action labels go in `lib/copy.ts` with both `en` and `ar`.
 - Why: locale routes render through `t()`.
-- Exceptions: Desk UI is currently English-only; do not silently bilingualize or further anglicize it without an owner decision.
+- Exceptions: Desk UI stays English-only by owner decision (2026-12-31). Do not bilingualize Desk chrome. Public strings still need `en` and `ar`.
 - Source: `lib/copy.ts`, `app/[locale]/*`.
 
 ### rule/copy-reuse-keys
@@ -62,4 +62,6 @@ Header language switch shows `EN` and `AR`. The unused `language` copy key is `E
 
 ## Desk copy
 
-Desk labels are hardcoded English (`Overview`, `Save`, `Sign out`, `Invalid desk password.`). Treat that as current evidence, not as a license to add more untranslated public strings.
+Desk labels stay hardcoded English (`Overview`, `Save`, `Sign out`, `Invalid desk password.`, `Continue as Maryam Rashid`, demo password hint). That is an accepted owner decision, not an open localization gap.
+
+Do not add Arabic Desk chrome. Do not use Desk English as a license to add untranslated **public** strings. Content fields the Desk edits (story title/excerpt, bio, SEO titles) remain bilingual because they publish to the atlas.

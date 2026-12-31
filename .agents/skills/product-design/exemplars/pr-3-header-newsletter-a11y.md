@@ -29,7 +29,7 @@ On a phone, the header is the reader's map of the atlas. If Menu is unlabeled, c
 
 - Newsletter pending label is still `…`.
 - API validation messages can still surface in English.
-- Auto-open after 12s remains a product choice, not a proven standard.
+- Auto-open after 12s is now an accepted owner decision (2026-12-31): keep it on home, with the existing session dismiss/done flags.
 - PR verification listed lint, TypeScript, and build; it did not record rendered checks at 1440 / 1024 / 768 / 390.
 
 ## Evidence
